@@ -13,8 +13,7 @@
 
   globalScope.APP_CONFIG = Object.freeze({
     localApiBaseUrl: 'http://localhost:3000',
-    productionApiBaseUrl: 'https://cst3144-after-school-backend.onrender.com',
-    ...existingConfig
+productionApiBaseUrl: 'https://m01044448-after-school.onrender.com',    ...existingConfig
   });
 })(typeof globalThis !== 'undefined' ? globalThis : window);
 
